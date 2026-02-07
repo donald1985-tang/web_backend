@@ -8926,3 +8926,749 @@ Opening JDBC Connection
 <==      Total: 0
 <==      Total: 0
 <==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ = ? and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ is null and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: cmmn(String), 2026-02-07 08:48:34.244(Timestamp), 512(Integer), 0(Integer)
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: 512(Integer), 0(Integer)
+==> Parameters: 2026-02-07 08:48:34.244(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: cmmn(String), 512(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ is null and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: 2026-02-07 08:48:44.254(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: cmmn(String), 512(Integer), 0(Integer)
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ = ? and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: 512(Integer), 0(Integer)
+==> Parameters: cmmn(String), 2026-02-07 08:48:44.254(Timestamp), 512(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ is null and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ = ? and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: cmmn(String), 512(Integer), 0(Integer)
+==> Parameters: 512(Integer), 0(Integer)
+==> Parameters: 2026-02-07 08:48:54.264(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: cmmn(String), 2026-02-07 08:48:54.264(Timestamp), 512(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ = ? and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ is null and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: 512(Integer), 0(Integer)
+==> Parameters: cmmn(String), 2026-02-07 08:49:04.273(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: 2026-02-07 08:49:04.273(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: cmmn(String), 512(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and (LOCK_EXP_TIME_ is not null and LOCK_EXP_TIME_ < ?) order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and (LOCK_EXP_TIME_ is not null and LOCK_EXP_TIME_ < ?) order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: cmmn(String), 2026-02-07 08:49:08.935(Timestamp), 3(Integer), 0(Integer)
+==> Parameters: 2026-02-07 08:49:08.935(Timestamp), 3(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is not null and LOCK_EXP_TIME_ < ? order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is not null and LOCK_EXP_TIME_ < ? order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: 2026-02-07 08:49:08.939(Timestamp), 3(Integer), 0(Integer)
+==> Parameters: cmmn(String), 2026-02-07 08:49:08.939(Timestamp), 3(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_EXTERNAL_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is not null and LOCK_EXP_TIME_ < ? order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_EXTERNAL_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is not null and LOCK_EXP_TIME_ < ? order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: cmmn(String), 2026-02-07 08:49:08.941(Timestamp), 3(Integer), 0(Integer)
+==> Parameters: 2026-02-07 08:49:08.941(Timestamp), 3(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ is null and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ = ? and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: 512(Integer), 0(Integer)
+==> Parameters: cmmn(String), 512(Integer), 0(Integer)
+==> Parameters: 2026-02-07 08:49:14.281(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: cmmn(String), 2026-02-07 08:49:14.28(Timestamp), 512(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ is null and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ = ? and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+Opening JDBC Connection
+==> Parameters: cmmn(String), 512(Integer), 0(Integer)
+==> Parameters: 2026-02-07 08:49:24.289(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: cmmn(String), 2026-02-07 08:49:24.289(Timestamp), 512(Integer), 0(Integer)
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: 512(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ = ? and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: cmmn(String), 512(Integer), 0(Integer)
+==> Parameters: cmmn(String), 2026-02-07 08:49:34.298(Timestamp), 512(Integer), 0(Integer)
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ is null and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: 2026-02-07 08:49:34.299(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: 512(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ = ? and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ is null and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: 512(Integer), 0(Integer)
+==> Parameters: cmmn(String), 2026-02-07 08:49:44.305(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: 2026-02-07 08:49:44.306(Timestamp), 512(Integer), 0(Integer)
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: cmmn(String), 512(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ is null and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ = ? and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: 2026-02-07 08:49:54.314(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: cmmn(String), 2026-02-07 08:49:54.314(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: cmmn(String), 512(Integer), 0(Integer)
+==> Parameters: 512(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ = ? and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ is null and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: cmmn(String), 2026-02-07 08:50:04.322(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: 512(Integer), 0(Integer)
+==> Parameters: cmmn(String), 512(Integer), 0(Integer)
+==> Parameters: 2026-02-07 08:50:04.323(Timestamp), 512(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and (LOCK_EXP_TIME_ is not null and LOCK_EXP_TIME_ < ?) order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and (LOCK_EXP_TIME_ is not null and LOCK_EXP_TIME_ < ?) order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: 2026-02-07 08:50:08.948(Timestamp), 3(Integer), 0(Integer)
+==> Parameters: cmmn(String), 2026-02-07 08:50:08.948(Timestamp), 3(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is not null and LOCK_EXP_TIME_ < ? order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is not null and LOCK_EXP_TIME_ < ? order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: 2026-02-07 08:50:08.951(Timestamp), 3(Integer), 0(Integer)
+==> Parameters: cmmn(String), 2026-02-07 08:50:08.951(Timestamp), 3(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_EXTERNAL_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is not null and LOCK_EXP_TIME_ < ? order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_EXTERNAL_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is not null and LOCK_EXP_TIME_ < ? order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: 2026-02-07 08:50:08.954(Timestamp), 3(Integer), 0(Integer)
+==> Parameters: cmmn(String), 2026-02-07 08:50:08.954(Timestamp), 3(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ is null and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ = ? and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: cmmn(String), 512(Integer), 0(Integer)
+==> Parameters: 2026-02-07 08:50:14.327(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: 512(Integer), 0(Integer)
+==> Parameters: cmmn(String), 2026-02-07 08:50:14.327(Timestamp), 512(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ = ? and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ is null and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: 2026-02-07 08:50:24.337(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: cmmn(String), 2026-02-07 08:50:24.337(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: cmmn(String), 512(Integer), 0(Integer)
+==> Parameters: 512(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ is null and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: cmmn(String), 512(Integer), 0(Integer)
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ = ? and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: 2026-02-07 08:50:34.344(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: 512(Integer), 0(Integer)
+==> Parameters: cmmn(String), 2026-02-07 08:50:34.344(Timestamp), 512(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ = ? and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ is null and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: cmmn(String), 2026-02-07 08:50:44.352(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: 2026-02-07 08:50:44.352(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: 512(Integer), 0(Integer)
+==> Parameters: cmmn(String), 512(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ = ? and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: cmmn(String), 512(Integer), 0(Integer)
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ is null and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: cmmn(String), 2026-02-07 08:50:54.36(Timestamp), 512(Integer), 0(Integer)
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: 2026-02-07 08:50:54.36(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: 512(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+Opening JDBC Connection
+==> Parameters: 512(Integer), 0(Integer)
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ = ? and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ is null and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: cmmn(String), 512(Integer), 0(Integer)
+==> Parameters: 2026-02-07 08:51:04.371(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: cmmn(String), 2026-02-07 08:51:04.371(Timestamp), 512(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and (LOCK_EXP_TIME_ is not null and LOCK_EXP_TIME_ < ?) order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and (LOCK_EXP_TIME_ is not null and LOCK_EXP_TIME_ < ?) order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: cmmn(String), 2026-02-07 08:51:08.962(Timestamp), 3(Integer), 0(Integer)
+==> Parameters: 2026-02-07 08:51:08.962(Timestamp), 3(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is not null and LOCK_EXP_TIME_ < ? order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is not null and LOCK_EXP_TIME_ < ? order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: 2026-02-07 08:51:08.966(Timestamp), 3(Integer), 0(Integer)
+==> Parameters: cmmn(String), 2026-02-07 08:51:08.966(Timestamp), 3(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_EXTERNAL_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is not null and LOCK_EXP_TIME_ < ? order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_EXTERNAL_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is not null and LOCK_EXP_TIME_ < ? order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: cmmn(String), 2026-02-07 08:51:08.968(Timestamp), 3(Integer), 0(Integer)
+==> Parameters: 2026-02-07 08:51:08.968(Timestamp), 3(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ is null and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: 2026-02-07 08:51:14.377(Timestamp), 512(Integer), 0(Integer)
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: 512(Integer), 0(Integer)
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ = ? and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: cmmn(String), 512(Integer), 0(Integer)
+==> Parameters: cmmn(String), 2026-02-07 08:51:14.377(Timestamp), 512(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: cmmn(String), 512(Integer), 0(Integer)
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ = ? and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: 512(Integer), 0(Integer)
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ is null and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: cmmn(String), 2026-02-07 08:51:24.384(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: 2026-02-07 08:51:24.384(Timestamp), 512(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ = ? and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: cmmn(String), 2026-02-07 08:51:34.389(Timestamp), 512(Integer), 0(Integer)
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: 512(Integer), 0(Integer)
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ is null and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: cmmn(String), 512(Integer), 0(Integer)
+==> Parameters: 2026-02-07 08:51:34.39(Timestamp), 512(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ is null and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: 2026-02-07 08:51:44.398(Timestamp), 512(Integer), 0(Integer)
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ = ? and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: 512(Integer), 0(Integer)
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: cmmn(String), 2026-02-07 08:51:44.398(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: cmmn(String), 512(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ is null and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ = ? and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: 2026-02-07 08:51:54.408(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: cmmn(String), 2026-02-07 08:51:54.408(Timestamp), 512(Integer), 0(Integer)
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: 512(Integer), 0(Integer)
+==> Parameters: cmmn(String), 512(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+Opening JDBC Connection
+==> Parameters: 512(Integer), 0(Integer)
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ = ? and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ is null and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: cmmn(String), 512(Integer), 0(Integer)
+==> Parameters: cmmn(String), 2026-02-07 08:52:04.416(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: 2026-02-07 08:52:04.416(Timestamp), 512(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and (LOCK_EXP_TIME_ is not null and LOCK_EXP_TIME_ < ?) order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and (LOCK_EXP_TIME_ is not null and LOCK_EXP_TIME_ < ?) order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: 2026-02-07 08:52:08.976(Timestamp), 3(Integer), 0(Integer)
+==> Parameters: cmmn(String), 2026-02-07 08:52:08.976(Timestamp), 3(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is not null and LOCK_EXP_TIME_ < ? order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is not null and LOCK_EXP_TIME_ < ? order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: cmmn(String), 2026-02-07 08:52:08.98(Timestamp), 3(Integer), 0(Integer)
+==> Parameters: 2026-02-07 08:52:08.98(Timestamp), 3(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_EXTERNAL_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is not null and LOCK_EXP_TIME_ < ? order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_EXTERNAL_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is not null and LOCK_EXP_TIME_ < ? order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: cmmn(String), 2026-02-07 08:52:08.982(Timestamp), 3(Integer), 0(Integer)
+==> Parameters: 2026-02-07 08:52:08.982(Timestamp), 3(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ is null and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+Opening JDBC Connection
+==> Parameters: cmmn(String), 512(Integer), 0(Integer)
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ = ? and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: 2026-02-07 08:52:14.423(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: cmmn(String), 2026-02-07 08:52:14.423(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: 512(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ is null and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ = ? and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: cmmn(String), 512(Integer), 0(Integer)
+==> Parameters: 512(Integer), 0(Integer)
+==> Parameters: 2026-02-07 08:52:24.431(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: cmmn(String), 2026-02-07 08:52:24.431(Timestamp), 512(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ = ? and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ is null and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: cmmn(String), 2026-02-07 08:52:34.439(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: 512(Integer), 0(Integer)
+==> Parameters: 2026-02-07 08:52:34.439(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: cmmn(String), 512(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ = ? and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ is null and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: cmmn(String), 2026-02-07 08:52:44.446(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: 2026-02-07 08:52:44.446(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: 512(Integer), 0(Integer)
+==> Parameters: cmmn(String), 512(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ = ? and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: cmmn(String), 2026-02-07 08:52:54.456(Timestamp), 512(Integer), 0(Integer)
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ is null and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: 512(Integer), 0(Integer)
+==> Parameters: cmmn(String), 512(Integer), 0(Integer)
+==> Parameters: 2026-02-07 08:52:54.456(Timestamp), 512(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ = ? and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ is null and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: 2026-02-07 08:53:04.464(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: cmmn(String), 2026-02-07 08:53:04.464(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: 512(Integer), 0(Integer)
+==> Parameters: cmmn(String), 512(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and (LOCK_EXP_TIME_ is not null and LOCK_EXP_TIME_ < ?) order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and (LOCK_EXP_TIME_ is not null and LOCK_EXP_TIME_ < ?) order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: cmmn(String), 2026-02-07 08:53:08.989(Timestamp), 3(Integer), 0(Integer)
+==> Parameters: 2026-02-07 08:53:08.989(Timestamp), 3(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is not null and LOCK_EXP_TIME_ < ? order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is not null and LOCK_EXP_TIME_ < ? order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: 2026-02-07 08:53:08.992(Timestamp), 3(Integer), 0(Integer)
+==> Parameters: cmmn(String), 2026-02-07 08:53:08.992(Timestamp), 3(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_EXTERNAL_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is not null and LOCK_EXP_TIME_ < ? order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_EXTERNAL_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is not null and LOCK_EXP_TIME_ < ? order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: 2026-02-07 08:53:08.994(Timestamp), 3(Integer), 0(Integer)
+==> Parameters: cmmn(String), 2026-02-07 08:53:08.994(Timestamp), 3(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ is null and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: 2026-02-07 08:53:14.474(Timestamp), 512(Integer), 0(Integer)
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ = ? and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: cmmn(String), 512(Integer), 0(Integer)
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: cmmn(String), 2026-02-07 08:53:14.474(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: 512(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ = ? and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: cmmn(String), 512(Integer), 0(Integer)
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ is null and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: 512(Integer), 0(Integer)
+==> Parameters: cmmn(String), 2026-02-07 08:53:24.482(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: 2026-02-07 08:53:24.482(Timestamp), 512(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ = ? and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: cmmn(String), 512(Integer), 0(Integer)
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ is null and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: 2026-02-07 08:53:34.491(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: cmmn(String), 2026-02-07 08:53:34.491(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: 512(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ is null and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ = ? and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: 2026-02-07 08:53:44.497(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: 512(Integer), 0(Integer)
+==> Parameters: cmmn(String), 2026-02-07 08:53:44.497(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: cmmn(String), 512(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ = ? and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: cmmn(String), 2026-02-07 08:53:54.508(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: 512(Integer), 0(Integer)
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ is null and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: cmmn(String), 512(Integer), 0(Integer)
+==> Parameters: 2026-02-07 08:53:54.508(Timestamp), 512(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ is null and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ = ? and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: 2026-02-07 08:54:04.516(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: cmmn(String), 2026-02-07 08:54:04.516(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: cmmn(String), 512(Integer), 0(Integer)
+==> Parameters: 512(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and (LOCK_EXP_TIME_ is not null and LOCK_EXP_TIME_ < ?) order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and (LOCK_EXP_TIME_ is not null and LOCK_EXP_TIME_ < ?) order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: cmmn(String), 2026-02-07 08:54:09.001(Timestamp), 3(Integer), 0(Integer)
+==> Parameters: 2026-02-07 08:54:09.001(Timestamp), 3(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is not null and LOCK_EXP_TIME_ < ? order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is not null and LOCK_EXP_TIME_ < ? order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: cmmn(String), 2026-02-07 08:54:09.005(Timestamp), 3(Integer), 0(Integer)
+==> Parameters: 2026-02-07 08:54:09.005(Timestamp), 3(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_EXTERNAL_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is not null and LOCK_EXP_TIME_ < ? order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_EXTERNAL_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is not null and LOCK_EXP_TIME_ < ? order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: cmmn(String), 2026-02-07 08:54:09.007(Timestamp), 3(Integer), 0(Integer)
+==> Parameters: 2026-02-07 08:54:09.007(Timestamp), 3(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ is null and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ = ? and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: cmmn(String), 512(Integer), 0(Integer)
+==> Parameters: cmmn(String), 2026-02-07 08:54:14.522(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: 2026-02-07 08:54:14.522(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: 512(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ = ? and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ is null and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_TIMER_JOB RES where SCOPE_TYPE_ = ? and DUEDATE_ <= ? and LOCK_OWNER_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE SCOPE_TYPE_ is null and LOCK_EXP_TIME_ is null order by RES.ID_ asc LIMIT ? OFFSET ?
+==> Parameters: 2026-02-07 08:54:24.531(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: cmmn(String), 2026-02-07 08:54:24.531(Timestamp), 512(Integer), 0(Integer)
+==> Parameters: cmmn(String), 512(Integer), 0(Integer)
+==> Parameters: 512(Integer), 0(Integer)
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+<==      Total: 0
+2026-02-07T08:54:30.632+08:00  INFO 12958 --- [web-base-system] [ionShutdownHook] o.f.j.s.i.a.AbstractAsyncExecutor        : Shutting down the async job executor [org.flowable.spring.job.service.SpringAsyncExecutor] for engine cmmn
+2026-02-07T08:54:30.633+08:00  INFO 12958 --- [web-base-system] [uire-timer-jobs] o.f.j.s.i.a.AcquireTimerJobsRunnable     : stopped async job due acquisition for engine cmmn
+2026-02-07T08:54:30.633+08:00  INFO 12958 --- [web-base-system] [et-expired-jobs] o.f.j.s.i.a.ResetExpiredJobsRunnable     : stopped resetting expired jobs for engine cmmn
+2026-02-07T08:54:30.633+08:00  INFO 12958 --- [web-base-system] [uire-async-jobs] o.f.j.s.i.a.AcquireAsyncJobsDueRunnable  : stopped async job due acquisition for engine cmmn
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE RES.LOCK_OWNER_ = ? order by RES.ID_ asc
+==> Parameters: ef0ad776-ebad-4596-89bd-9b13c0fcd8f9(String)
+<==      Total: 0
+Opening JDBC Connection
+==>  Preparing: update ACT_CMMN_RU_CASE_INST set LOCK_TIME_ = null, LOCK_OWNER_ = null where LOCK_OWNER_ = ?
+==> Parameters: ef0ad776-ebad-4596-89bd-9b13c0fcd8f9(String)
+<==    Updates: 0
+2026-02-07T08:54:30.650+08:00  INFO 12958 --- [web-base-system] [ionShutdownHook] o.f.j.s.i.a.AbstractAsyncExecutor        : Shutting down the async job executor [org.flowable.spring.job.service.SpringAsyncExecutor] for engine bpmn
+2026-02-07T08:54:30.650+08:00  INFO 12958 --- [web-base-system] [uire-timer-jobs] o.f.j.s.i.a.AcquireTimerJobsRunnable     : stopped async job due acquisition for engine bpmn
+2026-02-07T08:54:30.650+08:00  INFO 12958 --- [web-base-system] [et-expired-jobs] o.f.j.s.i.a.ResetExpiredJobsRunnable     : stopped resetting expired jobs for engine bpmn
+2026-02-07T08:54:30.650+08:00  INFO 12958 --- [web-base-system] [uire-async-jobs] o.f.j.s.i.a.AcquireAsyncJobsDueRunnable  : stopped async job due acquisition for engine bpmn
+Opening JDBC Connection
+==>  Preparing: SELECT RES.* from ACT_RU_JOB RES WHERE RES.LOCK_OWNER_ = ? order by RES.ID_ asc
+==> Parameters: 85d8f011-0753-479b-897d-96e2002a8ff5(String)
+<==      Total: 0
+Opening JDBC Connection
+==>  Preparing: update ACT_RU_EXECUTION set LOCK_TIME_ = null, LOCK_OWNER_ = null where LOCK_OWNER_ = ?
+==> Parameters: 85d8f011-0753-479b-897d-96e2002a8ff5(String)
+<==    Updates: 0
+2026-02-07T08:54:30.679+08:00  INFO 12958 --- [web-base-system] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-02-07T08:54:30.681+08:00  INFO 12958 --- [web-base-system] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
