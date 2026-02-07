@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions xmlns="http://www.omg.org/spec/BPMN/20100524/MODEL"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xmlns:flowable="http://flowable.org/bpmn"
+             targetNamespace="http://www.flowable.org/processdef">
+
+    <process id="parallel-process" name="Parallel Process" isExecutable="true">
+        <startEvent id="startEvent"/>
+        <sequenceFlow sourceRef="startEvent" targetRef="taskA"/>
+        
+        <userTask id="taskA" name="Task A" flowable:assignee="${assignee}"/>
+        <sequenceFlow sourceRef="taskA" targetRef="parallelGatewaySplit"/>
+        
+        <parallelGateway id="parallelGatewaySplit"/>
+        <sequenceFlow sourceRef="parallelGatewaySplit" targetRef="taskB1"/>
+        <sequenceFlow sourceRef="parallelGatewaySplit" targetRef="taskB2"/>
+        
+        <userTask id="taskB1" name="Task B1" flowable:assignee="${assignee}"/>
+        <sequenceFlow sourceRef="taskB1" targetRef="parallelGatewayJoin"/>
+        
+        <userTask id="taskB2" name="Task B2" flowable:assignee="${assignee}"/>
+        <sequenceFlow sourceRef="taskB2" targetRef="parallelGatewayJoin"/>
+        
+        <parallelGateway id="parallelGatewayJoin"/>
+        <sequenceFlow sourceRef="parallelGatewayJoin" targetRef="taskC"/>
+        
+        <userTask id="taskC" name="Task C" flowable:assignee="${assignee}"/>
+        <sequenceFlow sourceRef="taskC" targetRef="endEvent"/>
+        
+        <endEvent id="endEvent"/>
+    </process>
+</definitions>

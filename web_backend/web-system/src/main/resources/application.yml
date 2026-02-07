@@ -1,0 +1,78 @@
+spring:
+  application:
+    name: web-base-system
+  
+  datasource:
+    url: jdbc:mysql://localhost:33060/web_backend_db?useUnicode=true&characterEncoding=utf8&useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true
+    username: root
+    password: 12345678
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      password:
+      database: 0
+      timeout: 30000
+      connect-timeout: 10000
+      lettuce:
+        pool:
+          max-active: 8
+          max-wait: -1
+          max-idle: 8
+          min-idle: 0
+        shutdown-timeout: 100ms
+      repositories:
+        enabled: false
+  cache:
+    type: none
+
+# MyBatis-Plus 配置
+mybatis-plus:
+  # 配置 Mapper XML 文件位置
+  mapper-locations: classpath:mapper/**/*.xml
+  # 配置类型别名包
+  type-aliases-package: com.example.web_backend.system.entity
+  # 全局配置
+  global-config:
+    db-config:
+      # 主键类型 (AUTO: 数据库自增)
+      id-type: AUTO
+      # 逻辑删除字段
+      logic-delete-field: deleted
+      logic-delete-value: 1
+      logic-not-delete-value: 0
+  # MyBatis 配置
+  configuration:
+    # 驼峰命名转换
+    map-underscore-to-camel-case: true
+    # 日志输出
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+    # 开启缓存
+    cache-enabled: true
+
+# Flowable 配置
+flowable:
+  # 是否开启已部署流程的自动部署
+  check-process-definitions: true
+  # 流程图字体
+  activity-font-name: "宋体"
+  label-font-name: "宋体"
+  annotation-font-name: "宋体"
+  # 数据库自动更新
+  database-schema-update: true
+  # 异步执行器开关
+  async-executor-activate: true
+
+# SpringDoc OpenAPI 配置
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    operations-sorter: alpha
+    tags-sorter: alpha
+
+server:
+  port: 8080

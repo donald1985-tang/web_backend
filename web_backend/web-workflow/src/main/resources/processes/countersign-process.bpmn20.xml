@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions xmlns="http://www.omg.org/spec/BPMN/20100524/MODEL"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xmlns:flowable="http://flowable.org/bpmn"
+             targetNamespace="http://www.flowable.org/processdef">
+
+    <process id="countersignProcess" name="会签流程" isExecutable="true">
+        <startEvent id="startEvent" name="开始"/>
+        <sequenceFlow id="f1" sourceRef="startEvent" targetRef="submitTask"/>
+
+        <userTask id="submitTask" name="提交申请" flowable:assignee="${assignee}"/>
+        <sequenceFlow id="f2" sourceRef="submitTask" targetRef="countersignTask"/>
+
+        <userTask id="countersignTask" name="部门会签" flowable:assignee="${assignee}">
+            <multiInstanceLoopCharacteristics isSequential="false" flowable:collection="assigneeList" flowable:elementVariable="assignee">
+                <!-- 只要有一个人审批就通过，或者可以设置成全部通过 -->
+                <!-- <completionCondition>${nrOfCompletedInstances >= 1}</completionCondition> -->
+            </multiInstanceLoopCharacteristics>
+        </userTask>
+        <sequenceFlow id="f3" sourceRef="countersignTask" targetRef="endEvent"/>
+
+        <endEvent id="endEvent" name="结束"/>
+    </process>
+</definitions>

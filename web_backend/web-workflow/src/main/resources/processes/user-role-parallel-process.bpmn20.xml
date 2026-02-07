@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions xmlns="http://www.omg.org/spec/BPMN/20100524/MODEL"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xmlns:flowable="http://flowable.org/bpmn"
+             targetNamespace="http://www.flowable.org/processdef">
+
+    <process id="user-role-parallel-process" name="User Role Parallel Process" isExecutable="true">
+        <startEvent id="startEvent"/>
+        <sequenceFlow sourceRef="startEvent" targetRef="applyTask"/>
+        
+        <userTask id="applyTask" name="Apply Task" flowable:assignee="${assignee}"/>
+        <sequenceFlow sourceRef="applyTask" targetRef="fork"/>
+        
+        <parallelGateway id="fork"/>
+        <sequenceFlow sourceRef="fork" targetRef="roleTask"/>
+        <sequenceFlow sourceRef="fork" targetRef="userTask"/>
+        
+        <!-- Role Node: Assigned to SUPER_ADMIN role (ID: 1) -->
+        <userTask id="roleTask" name="Role Approval Task" flowable:candidateGroups="1"/>
+        <sequenceFlow sourceRef="roleTask" targetRef="join"/>
+        
+        <!-- User Node: Assigned to specific user (admin, ID: 1) -->
+        <userTask id="userTask" name="User Approval Task" flowable:assignee="1"/>
+        <sequenceFlow sourceRef="userTask" targetRef="join"/>
+        
+        <parallelGateway id="join"/>
+        <sequenceFlow sourceRef="join" targetRef="endEvent"/>
+        
+        <endEvent id="endEvent"/>
+    </process>
+</definitions>

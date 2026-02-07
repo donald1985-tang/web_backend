@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions xmlns="http://www.omg.org/spec/BPMN/20100524/MODEL"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xmlns:flowable="http://flowable.org/bpmn"
+             targetNamespace="http://www.flowable.org/processdef">
+
+    <process id="approval-process" name="多级审批流程" isExecutable="true">
+        <startEvent id="startEvent"/>
+        <sequenceFlow sourceRef="startEvent" targetRef="userTask"/>
+        
+        <!-- 普通用户提交申请 -->
+        <userTask id="userTask" name="用户提交申请" flowable:candidateGroups="USER"/>
+        <sequenceFlow sourceRef="userTask" targetRef="adminTask"/>
+        
+        <!-- 系统管理员审批 -->
+        <userTask id="adminTask" name="管理员审批" flowable:candidateGroups="ADMIN"/>
+        <sequenceFlow sourceRef="adminTask" targetRef="superAdminTask"/>
+        
+        <!-- 超级管理员最终审批 -->
+        <userTask id="superAdminTask" name="超级管理员最终审批" flowable:candidateGroups="SUPER_ADMIN"/>
+        <sequenceFlow sourceRef="superAdminTask" targetRef="endEvent"/>
+        
+        <endEvent id="endEvent"/>
+    </process>
+</definitions>

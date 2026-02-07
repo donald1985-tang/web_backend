@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions
+  xmlns="http://www.omg.org/spec/BPMN/20100524/MODEL"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+  xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI"
+  xmlns:omgdc="http://www.omg.org/spec/DD/20100524/DC"
+  xmlns:omgdi="http://www.omg.org/spec/DD/20100524/DI"
+  xmlns:flowable="http://flowable.org/bpmn"
+  typeLanguage="http://www.w3.org/2001/XMLSchema"
+  expressionLanguage="http://www.w3.org/1999/XPath"
+  targetNamespace="http://flowable.org/processdef"
+  exporter="Flowable Open Source Modeler"
+  exporterVersion="7.0.0">
+
+  <process id="parallelApprovalProcess" name="并行审批流程" isExecutable="true">
+
+    <startEvent id="startEvent" name="开始" />
+
+    <userTask id="submitTask" name="提交申请" flowable:assignee="3" />
+
+    <exclusiveGateway id="submitGateway" name="提交判断" />
+
+    <parallelGateway id="parallelStart" name="并行开始" />
+
+    <userTask id="managerApproval" name="部门经理审批" flowable:assignee="2" />
+
+    <userTask id="financeApproval" name="财务审批" flowable:assignee="1" />
+
+    <parallelGateway id="parallelEnd" name="并行结束" />
+
+    <exclusiveGateway id="approvalGateway" name="审批判断" />
+
+    <userTask id="rejectTask" name="驳回修改" flowable:assignee="3" />
+
+    <endEvent id="endEvent" name="结束" />
+
+    <sequenceFlow id="startToSubmit" sourceRef="startEvent" targetRef="submitTask" />
+
+    <sequenceFlow id="submitToGateway" sourceRef="submitTask" targetRef="submitGateway" />
+
+    <sequenceFlow id="submitToParallel" sourceRef="submitGateway" targetRef="parallelStart" />
+
+    <sequenceFlow id="parallelToManager" sourceRef="parallelStart" targetRef="managerApproval" />
+
+    <sequenceFlow id="parallelToFinance" sourceRef="parallelStart" targetRef="financeApproval" />
+
+    <sequenceFlow id="managerToParallelEnd" sourceRef="managerApproval" targetRef="parallelEnd" />
+
+    <sequenceFlow id="financeToParallelEnd" sourceRef="financeApproval" targetRef="parallelEnd" />
+
+    <sequenceFlow id="parallelEndToApprovalGateway" sourceRef="parallelEnd" targetRef="approvalGateway" />
+
+    <sequenceFlow id="approvalToEnd" sourceRef="approvalGateway" targetRef="endEvent">
+      <conditionExpression xsi:type="tFormalExpression">${managerApproval == 'approve' and financeApproval == 'approve'}</conditionExpression>
+    </sequenceFlow>
+
+    <sequenceFlow id="approvalToReject" sourceRef="approvalGateway" targetRef="rejectTask">
+      <conditionExpression xsi:type="tFormalExpression">${managerApproval == 'reject' or financeApproval == 'reject'}</conditionExpression>
+    </sequenceFlow>
+
+    <sequenceFlow id="rejectToSubmit" sourceRef="rejectTask" targetRef="submitTask" />
+
+  </process>
+
+  <bpmndi:BPMNDiagram id="BPMNDiagram_parallelApprovalProcess">
+    <bpmndi:BPMNPlane bpmnElement="parallelApprovalProcess" id="BPMNPlane_parallelApprovalProcess">
+      <bpmndi:BPMNShape bpmnElement="startEvent" id="BPMNShape_startEvent">
+        <omgdc:Bounds height="30.0" width="30.0" x="100.0" y="150.0" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape bpmnElement="submitTask" id="BPMNShape_submitTask">
+        <omgdc:Bounds height="80.0" width="100.0" x="180.0" y="125.0" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape bpmnElement="submitGateway" id="BPMNShape_submitGateway">
+        <omgdc:Bounds height="30.0" width="30.0" x="330.0" y="150.0" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape bpmnElement="parallelStart" id="BPMNShape_parallelStart">
+        <omgdc:Bounds height="30.0" width="30.0" x="400.0" y="150.0" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape bpmnElement="managerApproval" id="BPMNShape_managerApproval">
+        <omgdc:Bounds height="80.0" width="100.0" x="480.0" y="80.0" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape bpmnElement="financeApproval" id="BPMNShape_financeApproval">
+        <omgdc:Bounds height="80.0" width="100.0" x="480.0" y="220.0" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape bpmnElement="parallelEnd" id="BPMNShape_parallelEnd">
+        <omgdc:Bounds height="30.0" width="30.0" x="630.0" y="150.0" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape bpmnElement="approvalGateway" id="BPMNShape_approvalGateway">
+        <omgdc:Bounds height="30.0" width="30.0" x="700.0" y="150.0" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape bpmnElement="rejectTask" id="BPMNShape_rejectTask">
+        <omgdc:Bounds height="80.0" width="100.0" x="780.0" y="80.0" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape bpmnElement="endEvent" id="BPMNShape_endEvent">
+        <omgdc:Bounds height="30.0" width="30.0" x="780.0" y="220.0" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge bpmnElement="startToSubmit" id="BPMNEdge_startToSubmit">
+        <omgdi:waypoint x="130.0" y="165.0" />
+        <omgdi:waypoint x="180.0" y="165.0" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge bpmnElement="submitToGateway" id="BPMNEdge_submitToGateway">
+        <omgdi:waypoint x="280.0" y="165.0" />
+        <omgdi:waypoint x="330.0" y="165.0" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge bpmnElement="submitToParallel" id="BPMNEdge_submitToParallel">
+        <omgdi:waypoint x="360.0" y="165.0" />
+        <omgdi:waypoint x="400.0" y="165.0" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge bpmnElement="parallelToManager" id="BPMNEdge_parallelToManager">
+        <omgdi:waypoint x="430.0" y="150.0" />
+        <omgdi:waypoint x="480.0" y="120.0" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge bpmnElement="parallelToFinance" id="BPMNEdge_parallelToFinance">
+        <omgdi:waypoint x="430.0" y="180.0" />
+        <omgdi:waypoint x="480.0" y="260.0" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge bpmnElement="managerToParallelEnd" id="BPMNEdge_managerToParallelEnd">
+        <omgdi:waypoint x="580.0" y="120.0" />
+        <omgdi:waypoint x="630.0" y="150.0" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge bpmnElement="financeToParallelEnd" id="BPMNEdge_financeToParallelEnd">
+        <omgdi:waypoint x="580.0" y="260.0" />
+        <omgdi:waypoint x="630.0" y="180.0" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge bpmnElement="parallelEndToApprovalGateway" id="BPMNEdge_parallelEndToApprovalGateway">
+        <omgdi:waypoint x="660.0" y="165.0" />
+        <omgdi:waypoint x="700.0" y="165.0" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge bpmnElement="approvalToEnd" id="BPMNEdge_approvalToEnd">
+        <omgdi:waypoint x="730.0" y="180.0" />
+        <omgdi:waypoint x="830.0" y="235.0" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge bpmnElement="approvalToReject" id="BPMNEdge_approvalToReject">
+        <omgdi:waypoint x="730.0" y="150.0" />
+        <omgdi:waypoint x="780.0" y="165.0" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge bpmnElement="rejectToSubmit" id="BPMNEdge_rejectToSubmit">
+        <omgdi:waypoint x="830.0" y="125.0" />
+        <omgdi:waypoint x="230.0" y="165.0" />
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</definitions>

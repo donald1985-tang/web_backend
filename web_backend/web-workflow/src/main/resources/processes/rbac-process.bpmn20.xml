@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions xmlns="http://www.omg.org/spec/BPMN/20100524/MODEL"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xmlns:flowable="http://flowable.org/bpmn"
+             targetNamespace="http://www.flowable.org/processdef">
+
+    <process id="rbac-process" name="RBAC Process" isExecutable="true">
+        <startEvent id="startEvent"/>
+        <sequenceFlow sourceRef="startEvent" targetRef="fork"/>
+        
+        <parallelGateway id="fork"/>
+        <sequenceFlow sourceRef="fork" targetRef="taskSuper"/>
+        <sequenceFlow sourceRef="fork" targetRef="taskAdmin"/>
+        <sequenceFlow sourceRef="fork" targetRef="taskUser"/>
+        
+        <userTask id="taskSuper" name="Super Admin Task" flowable:candidateGroups="SUPER_ADMIN"/>
+        <sequenceFlow sourceRef="taskSuper" targetRef="join"/>
+        
+        <userTask id="taskAdmin" name="Admin Task" flowable:candidateGroups="ADMIN"/>
+        <sequenceFlow sourceRef="taskAdmin" targetRef="join"/>
+        
+        <userTask id="taskUser" name="User Task" flowable:candidateGroups="USER"/>
+        <sequenceFlow sourceRef="taskUser" targetRef="join"/>
+        
+        <parallelGateway id="join"/>
+        <sequenceFlow sourceRef="join" targetRef="endEvent"/>
+        
+        <endEvent id="endEvent"/>
+    </process>
+</definitions>
